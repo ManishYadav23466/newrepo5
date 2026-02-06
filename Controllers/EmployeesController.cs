@@ -37,6 +37,8 @@ namespace EmployeeAdminPortal.Controllers
             }
             else
             {
+                var a = 5;
+                Console.WriteLine(a);
                 dbContext.Employees.Remove(emp);
 
                 await dbContext.SaveChangesAsync();
@@ -82,6 +84,7 @@ namespace EmployeeAdminPortal.Controllers
             }
             else
             {
+                //my name is manish yadav
                 return Ok(empdata);
             }
         }
